@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Lottery Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="ring"></div>
+
+        <div class="content">
+
+            <h1>LOTTERY GAME</h1>
+
+            <p>Choose a number between 0 and 9</p>
+
+            <input
+                type="number"
+                id="userNumber"
+                placeholder="Enter your number (0-9)"
+                min="0"
+                max="9"
+            >
+
+            <button onclick="checkLottery()">
+                TRY YOUR LUCK
+            </button>
+
+            <h2 id="result"></h2>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
